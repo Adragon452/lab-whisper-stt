@@ -29,6 +29,17 @@ You're working as an AI consultant for a company that needs to transcribe meetin
 
 ---
 
+## Core path
+
+1. Load one audio file.
+2. Transcribe it without a prompt.
+3. Transcribe it with a prompt.
+4. Split a longer file into chunks.
+5. Add timestamps to the chunk results.
+6. Export the final transcript.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must write, run, test, and explain your own code.
+
 ## Introduction
 
 Welcome to the Whisper STT (Speech-to-Text) Implementation lab! In this exercise, you'll learn how to use OpenAI's Whisper API to transcribe audio files. Whisper is a powerful speech recognition model that can handle multiple languages, accents, and audio qualities.
@@ -87,9 +98,14 @@ You'll implement a solution that:
 3. Prepare audio file handling
 
 **Required packages:**
+<details>
+<summary>Show code for this step (bash)</summary>
+
 ```bash
 pip install openai pydub
 ```
+
+</details>
 
 **Note:** `pydub` requires `ffmpeg` for audio processing. Install it:
 - **Windows:** Download from [ffmpeg.org](https://ffmpeg.org/download.html) or use `choco install ffmpeg`
@@ -229,44 +245,10 @@ This is new. Take your time to research and implement!
 
 ## Submission Guidelines
 
-### What to Submit
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
 
-**Required deliverables:**
-- [ ] Your complete `whisper_transcription.py` file with:
-  - Basic transcription functions
-  - Chunking implementation
-  - Prompted and unprompted transcription
-  - Timestamp extraction
-  - Export functions
-- [ ] Sample transcriptions (JSON, text, SRT formats)
-- [ ] Screenshots or output showing:
-  - Successful transcriptions
-  - Comparison between prompted and unprompted
-  - Timestamp extraction
-  - Chunked transcription results
-- [ ] A brief report (1 page) including:
-  - Differences between prompted and unprompted transcriptions
-  - Benefits of chunking for long audio
-  - Challenges you faced
-  - Recommendations for improving accuracy
-
-### How to Submit
-
-**Upload your work:**
-1. **For code files:** Upload your Python script
-2. **For transcriptions:** Upload sample output files
-3. **For screenshots:** Upload PNG or JPG images
-4. **For reports:** Upload PDF or text files
-
-**Important notes:**
-- Include your API key setup (but not the actual key!)
-- Show examples of both prompted and unprompted transcriptions
-- Document your chunking strategy
-- Explain timestamp handling
-
-**Due date:** Check with your instructor for the specific due date.
-
----
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Troubleshooting
 
@@ -371,3 +353,38 @@ These skills are essential for building transcription systems and working with a
 ---
 
 *Excellent work on implementing Whisper STT! You've learned how to transcribe audio, handle long recordings, and extract timestamps - skills that are valuable in many AI applications.*
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Save each intermediate result
+
+Keep the raw response, the cleaned transcript, and the timestamped transcript as separate outputs.
+
+### Tip 2: Compare one variable at a time
+
+When you compare prompts, keep the audio file and model settings unchanged.
+
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

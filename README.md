@@ -1,7 +1,5 @@
 # Whisper STT Implementation
 
-**Track:** Module 1 — Speech · **When:** Week 2, Day 2 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
